@@ -1,7 +1,33 @@
 django-ical
 ===========
 
-|pypi| |docs| |build| |django-commons|
+.. image:: https://img.shields.io/badge/Django%20Commons-Project-blue.svg
+   :target: https://github.com/django-commons/
+   :alt: Django Commons
+
+.. image:: https://img.shields.io/github/stars/django-commons/django-ical.svg?label=Stars&style=social
+   :target: https://github.com/django-commons/django-ical
+   :alt: GitHub stars
+
+.. image:: https://img.shields.io/pypi/v/django-ical.svg
+   :target: https://pypi.org/project/django-ical/
+   :alt: PyPI release
+
+.. image:: https://img.shields.io/pypi/pyversions/django-ical.svg
+   :target: https://pypi.org/project/django-ical/
+   :alt: Supported Python versions
+
+.. image:: https://img.shields.io/pypi/frameworkversions/django/django-ical.svg
+   :target: https://pypi.org/project/django-ical/
+   :alt: Supported Django versions
+
+.. image:: https://img.shields.io/readthedocs/django-ical.svg
+   :target: https://django-ical.readthedocs.io/
+   :alt: Documentation
+
+.. image:: https://github.com/django-commons/django-ical/actions/workflows/test.yml/badge.svg
+   :target: https://github.com/django-commons/django-ical/actions/workflows/test.yml
+   :alt: Test
 
 django-ical is a simple library/framework for creating
 `iCal <https://www.rfc-editor.org/rfc/rfc2445.txt>`_
@@ -25,21 +51,3 @@ Documentation
 Documentation is hosted on Read the Docs:
 
 https://django-ical.readthedocs.io/en/latest/
-
-
-.. |pypi| image:: https://img.shields.io/pypi/v/django-ical.svg
-    :alt: PyPI
-    :target: https://pypi.org/project/django-ical/
-
-.. |docs| image:: https://readthedocs.org/projects/django-ical/badge/?version=latest
-    :alt: Documentation Status
-    :scale: 100%
-    :target: https://django-ical.readthedocs.io/en/latest/?badge=latest
-
-.. |build| image:: https://github.com/django-commons/django-ical/actions/workflows/test.yml/badge.svg
-   :target: https://github.com/django-commons/django-ical/actions/workflows/test.yml
-   :alt: GitHub Actions
-
-.. |django-commons| image:: https://img.shields.io/badge/Django%20Commons-organization-blue
-   :target: https://github.com/django-commons/
-   :alt: Django Commons
